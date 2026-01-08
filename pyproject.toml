@@ -1,0 +1,17 @@
+[project]
+name = "vibrashift"
+version = "0.1.0"
+requires-python = ">=3.8"
+
+dependencies = [
+    "numpy",
+    "h5py",
+]
+
+[project.scripts]
+vibrashift = "vibrashift.cli:main"
+
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
